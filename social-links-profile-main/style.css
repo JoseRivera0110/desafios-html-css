@@ -6,6 +6,7 @@
     --ColorGrey700: hsl(0, 0%, 20%);
     --ColorGrey800: hsl(0, 0%, 12%);
     --ColorGrey900: hsl(0, 0%, 8%);
+    /* fuente */
     --Font_size: 14px;
 }    
 *,
@@ -24,19 +25,17 @@ body{
     color: var(--ColorWhite);
     font-family: "Inter", sans-serif;
     font-optical-sizing: auto;
-    /* font-weight: <weight>; */
     font-style: normal;
-    /* font-size: var(--Font_size); */
     height: 100%;
 }
 .card{
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 18px;
+    gap: 25px;
     background-color: var(--ColorGrey800);
     border-radius: 15px;
-    width: max-content;
+    width: 25rem;
     padding: 40px;
 }
 .card__profile, .profile__info{
@@ -45,7 +44,7 @@ body{
     align-items: center; 
     gap: 30px;
 }
-.profile__avatar, .profile__info{
+.profile__avatar{
     display: flex;
     flex-direction: column;
     align-items: center;    
@@ -77,11 +76,37 @@ body{
 .description__text{
     font-weight: 300;
 }    
-
+.card__btn{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+}
 .btn{
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    background-color: var(--ColorGrey700);
+    border-radius: 8px;
     color: var(--ColorWhite);
     text-decoration: none;
     font-weight: 700;
+    padding: 15px;
+    transition: .2s linear;
 }
+
+.btn:hover{
+    background-color: var(--ColorGreen);
+    color: var(--ColorGrey700);
+    cursor: pointer;
+}
+
 .attribution { font-size: 0.6875rem; text-align: center; }
 .attribution a { color: var(--ColorWhite); font-weight: 600;}
+
+@media (width < 400px){
+    .card{
+        width: 20rem;
+        padding: 20px;
+    }
+}
