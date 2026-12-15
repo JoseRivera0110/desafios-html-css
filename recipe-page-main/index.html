@@ -14,6 +14,8 @@
   <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
   <style>
     :root{
+      min-height: max-content;
+      height: 100%;
       --Color_White: hsl(0, 0%, 100%);
       --Color_Stone-100: hsl(30, 54%, 90%);
       --Color_Stone-150: hsl(30, 18%, 87%);
@@ -32,6 +34,8 @@
       box-sizing: border-box;
     }
     body{
+      min-height: max-content;
+      height: 100%;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -42,8 +46,7 @@
       font-weight: 400;
       font-style: normal;
       color: var(--Color_Stone-600);
-      height: 340dvh;
-      min-height: max-content;
+      
     }
 
     .card{
@@ -52,7 +55,7 @@
       background-color: var(--Color_White);
       border-radius: 20px;
       max-width: 45rem;
-      padding: 40px;
+      padding: 2.5rem;
       gap: 30px; 
     }
     .card__content{
@@ -76,7 +79,7 @@
       display: flex;
       flex-direction: column;
       gap: 10px;
-      padding-left: 25px;
+      padding-inline-start: 25px;
       margin-bottom: 0;
     }
     .card__title, .recipe-info__title{
@@ -103,8 +106,8 @@
     }
     .preparation__title{
       color: var(--Color_Rose-800);
+      font-size: 1.17em;
       margin: 0;
-      /* font-weight: 600; */
     }
     .preparation__item::marker{
       color: var(--Color_Rose-800);
@@ -114,14 +117,14 @@
       font-weight: 700;
     }
     .preparation__item, .recipe-info__item{
-      padding-left: 15px;
+      padding-inline-start: 15px;
     }
 
     .recipe-info{
       display: flex;
       flex-direction: column;
       gap: 15px;
-      padding: 40px 0;
+      padding: 2.5rem 0;
     }
     .recipe-info__ingredients{
       padding-top: 0;
@@ -131,7 +134,7 @@
       border-bottom: 1px solid var(--Color_Stone-150);
     }
     .recipe-info__nutrition{
-      padding-bottom: 0;
+      padding-block-end: 0;
     }
 
     .table__nutrition{
@@ -168,13 +171,13 @@
 </head>
 <body>
   
-  <div class="card">
+  <div class="card" role="main">
     <img src="assets/images/image-omelette.jpeg" alt="omelette" class="card__img-omelette">
     <div class="card__content">
       <h1 class="card__title">Simple Omelette Recipe</h1>
       <p class="card__text">An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked to perfection, optionally filled with your choice of cheese, vegetables, or meats.</p>
       <div class="card__preparation">
-        <h3 class="preparation__title">Preparation time</h3>
+        <h2 class="preparation__title">Preparation time</h2>
         <ul class="preparation__list list">
           <li class="preparation__item"><span class="outfit_700">Total:</span> Approximately 10 minutes</li>
           <li class="preparation__item"><span class="outfit_700">Preparation:</span> 5 minutes</li>
@@ -229,7 +232,7 @@
     </div>
   </div>
 
-  <footer class="attribution">
+  <footer class="attribution" role="contentinfo">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
     Coded by <a href="#">Jose Rivera</a>.
   </footer>
